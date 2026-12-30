@@ -1,47 +1,28 @@
 <div align="center">
 
-# VERO
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/verointelligence/veropol/main/public/assets/BANNER-light.png">
+  <img alt="VERO. The world, verified." src="https://raw.githubusercontent.com/verointelligence/veropol/main/public/assets/BANNER.png">
+</picture>
 
-### The world, verified.
+<br>
 
-Independent global intelligence and diplomatic monitoring observatory.
-
-[veropol.onrender.com](https://veropol.onrender.com)
+[![Open VERO](https://img.shields.io/badge/Open_VERO-FF5F0F?style=for-the-badge&logoColor=white)](https://veropol.onrender.com)
+[![Instagram](https://img.shields.io/badge/@verointels-101113?style=for-the-badge&logo=instagram&logoColor=ECECEE)](https://www.instagram.com/verointels/)
+[![Discord](https://img.shields.io/badge/Community-101113?style=for-the-badge&logo=discord&logoColor=ECECEE)](https://discord.gg/MGHqzQ3Umm)
 
 </div>
 
----
+### `●` Signal, not noise.
 
-## What VERO does
+The loudest story is rarely the clearest one. VERO reads **18 vetted newsrooms** and puts their reporting side by side. Never blended. Always linked.
 
-**Live.** Every theater, refreshed every 5 minutes.
+| `●` **Live** | `●` **Explore** | `●` **Articles** |
+|:--|:--|:--|
+| The fronts that matter, as they move. | Any place, any name, any crisis. | Signed by people. Open to reply. |
 
-**Explore.** Search any region, leader or crisis across vetted sources.
+> **Read it. Check it. Answer it.**
 
-**Reports.** Every event gets its own VERO overview: what happened, who is involved, why it matters. Each overview links back to the original publisher.
-
-**Articles.** Signed analysis from independent authors.
-
-**Profiles.** Public author pages at `/u/username`.
-
-**Methodology.** How VERO chooses its sources, in the open.
-
-## How VERO works
-
-- Vetted sources only. Headlines come from established outlets with editorial accountability.
-- Always credited. The original publisher is named and linked on every card and every report.
-- English only. One language, one standard, everywhere.
-
-## Built with
-
-Next.js 16 (App Router), React 19, MongoDB. Hosted on Render.
-
-## License
-
-VERO is proprietary software. Copyright 2026 VERO. All rights reserved.
-
-No part of this repository may be copied, modified, distributed or used to build a competing service without written permission. See [LICENSE](LICENSE).
-
-## Contact
-
-veropol@proton.me
+<div align="center">
+<sub>VERO is proprietary. © 2026 VERO. All rights reserved.</sub>
+</div>
